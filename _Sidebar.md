@@ -1,6 +1,6 @@
   * [Home](https://github.com/QualTune/docs/wiki)
-    * [Test Automation BootCamp](https://github.com/QualTune/docs/wiki/test-automation)
-	* [Code Quality BootCamp](https://github.com/QualTune/docs/wiki/code-quality)
+    * [Test Automation BootCamp](https://github.com/QualTune/docs/wiki/test-automation/home)
+	* [Code Quality BootCamp](https://github.com/QualTune/docs/wiki/code-quality/home)
   * [Installation](https://github.com/QualTune/docs/wiki/Installation)
   * [Usage](https://github.com/QualTune/docs/wiki/Usage)
     * [Tutorial mode](https://github.com/QualTune/docs/wiki/Tutorial-mode)
