@@ -2,10 +2,12 @@
     * [Test Automation BootCamp](https://github.com/QualTune/docs/wiki/automation-home)
 	  * Theory
 	    * [ISTQB](https://github.com/QualTune/docs/wiki/istqb-home)
+	  * Practice
+	    * Web
+		  * [Selenium](https://github.com/QualTune/docs/wiki/selenium-home)
+		  * [Cypress](https://github.com/QualTune/docs/wiki/cypress-home)
+		* Windows
+		  * [Winium](https://github.com/QualTune/docs/wiki/winium-home)
+		  * [WinAppDriver](https://github.com/QualTune/docs/wiki/winappdriver-home)
+		* Mobile
 	* [Code Quality BootCamp](https://github.com/QualTune/docs/wiki/quality-home)
-  * [Installation](https://github.com/QualTune/docs/wiki/Installation)
-  * [Usage](https://github.com/QualTune/docs/wiki/Usage)
-    * [Tutorial mode](https://github.com/QualTune/docs/wiki/Tutorial-mode)
-    * [Init mode](https://github.com/QualTune/docs/wiki/In%C4%B1it-mode)
-    * [Command line modifiers](https://github.com/QualTune/docs/wiki/Command-line-modifiers)
-  * [Roadmap](https://github.com/QualTune/docs/wiki/Roadmap)
