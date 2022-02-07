@@ -10,4 +10,12 @@
 		  * [Winium](https://github.com/QualTune/docs/wiki/winium-home)
 		  * [WinAppDriver](https://github.com/QualTune/docs/wiki/winappdriver-home)
 		* Mobile
+		* API
+		  * [RestSharp](https://github.com/QualTune/docs/wiki/restsharp-home)
+		  * [RestAssured](https://github.com/QualTune/docs/wiki/restassured-home)
+		  * [PostMan](https://github.com/QualTune/docs/wiki/postman-home)
+		* Performance
+		  * [JMeter](https://github.com/QualTune/docs/wiki/jmeter-home)
+		  * [Locust](https://github.com/QualTune/docs/wiki/locust-home)
+		  * [Gatling](https://github.com/QualTune/docs/wiki/gatling-home)	
 	* [Code Quality BootCamp](https://github.com/QualTune/docs/wiki/quality-home)
