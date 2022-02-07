@@ -1,5 +1,7 @@
   * [Home](https://github.com/QualTune/docs/wiki)
     * [Test Automation BootCamp](https://github.com/QualTune/docs/wiki/automation-home)
+	  * [Theory]
+	    * [ISTQB](https://github.com/QualTune/docs/wiki/istqb-home)
 	* [Code Quality BootCamp](https://github.com/QualTune/docs/wiki/quality-home)
   * [Installation](https://github.com/QualTune/docs/wiki/Installation)
   * [Usage](https://github.com/QualTune/docs/wiki/Usage)
