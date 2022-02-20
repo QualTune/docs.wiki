@@ -14,7 +14,10 @@
 		  * [What is API Testing?](https://github.com/QualTune/docs/wiki/What-is-API-Testing%3F)
                   * [PostMan](https://github.com/QualTune/docs/wiki/postman-home)
                   * [RestSharp](https://github.com/QualTune/docs/wiki/restsharp-home)
-		  * [RestAssured](https://github.com/QualTune/docs/wiki/restassured-home)		  
+		  * [RestAssured](https://github.com/QualTune/docs/wiki/restassured-home)	
+		  * [JMeter](https://github.com/QualTune/docs/wiki/jmeter-home)
+		  * [Locust](https://github.com/QualTune/docs/wiki/locust-home)
+		  * [Gatling](https://github.com/QualTune/docs/wiki/gatling-home)	  
 		* Performance
 		  * [JMeter](https://github.com/QualTune/docs/wiki/jmeter-home)
 		  * [Locust](https://github.com/QualTune/docs/wiki/locust-home)
