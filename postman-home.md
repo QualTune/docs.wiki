@@ -9,6 +9,8 @@
 * Response in Postman
 * Request Parameters in Postman
 * POST Request using Postman
+* PUT Request using Postman
+* FETCH Request using Postman
 * Environment Variables in Postman
 * Collections In Postman
 
